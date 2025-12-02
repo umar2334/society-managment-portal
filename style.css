@@ -1,0 +1,53 @@
+.fade-in { animation: fadeIn 0.4s; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #888; border-radius: 3px; }
+
+#image-modal { display: none; }
+#image-modal.active { display: flex; }
+
+/* --- MEMBER IMAGES --- */
+.member-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 15px auto;
+    border: 4px solid white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.member-card {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    width: 300px; /* Fixed width for better alignment */
+}
+
+.member-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15);
+}
+
+/* --- UPDATED VOUCHER HOVER --- */
+.img-trigger { position: relative; display: inline-block; }
+.hover-preview {
+    display: none;
+    position: absolute;
+    bottom: 120%; 
+    right: 0;
+    width: 250px; /* Bigger width for better view */
+    background: white; 
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+    border: 2px solid #3b82f6;
+    z-index: 100;
+}
+/* Show on hover */
+.img-trigger:hover .hover-preview { display: block; animation: fadeIn 0.2s ease-in-out; }
